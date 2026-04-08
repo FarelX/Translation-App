@@ -4,7 +4,7 @@ A secure and lightweight web application that provides smart text translation us
 
 ## 📸 Preview
 
-![preview](public\images\ss.gif)
+![preview](public/images/ss.gif)
 
 ## ✨ Features
 
@@ -25,12 +25,11 @@ Before you begin, ensure you have the following installed:
 ## 🔧 Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/FarelX/translation-app.git
    cd translation-app
    ```
-
-````
 
 2. **Install dependencies**
 
@@ -63,7 +62,7 @@ Before you begin, ensure you have the following installed:
    npm start
    ```
 
-   The app should now be running at `http://localhost:3001`
+   The app should now be running at `http://localhost:3000`
 
 ## 📁 Project Structure
 
@@ -109,8 +108,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📚 Course Information
 
 This project was built and expanded upon as part of the **AI Engineering** section of the [Scrimba Full Stack Developer Path](https://scrimba.com/fullstack-path-c0fullstack).
-
-```
-
-```
-````
