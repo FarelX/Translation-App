@@ -87,6 +87,7 @@ async function handleSubmit(e) {
           🔊
         </button>
     </div>`;
+    userInput.value = "";
   } catch (err) {
     console.error(err);
     outputSection.innerHTML += `
